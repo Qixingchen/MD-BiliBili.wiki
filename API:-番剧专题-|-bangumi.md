@@ -2,7 +2,7 @@
 
 http://api.bilibili.cn/bangumi
 
-需要 App Key
+需要 `App Key`
 
 #### 参数
 
